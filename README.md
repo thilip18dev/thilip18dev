@@ -60,3 +60,5 @@ I'm a Computer Science student (B.E. CSE, graduating 2026) passionate about craf
     <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" title="Email" alt="Email" width="50" height="50"/>
   </a>
 </p>
+
+![snake gif](https://github.com/SubashSK777/SubashSK777/blob/output/github-snake-dark.svg)
